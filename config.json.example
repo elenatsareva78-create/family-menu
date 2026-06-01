@@ -1,0 +1,10 @@
+{
+  "gemini_api_key": "ВСТАВЬТЕ_КЛЮЧ_СЮДА",
+  "model": "gemini-2.5-flash-lite",
+  "fallback_models": [
+    "gemini-2.5-flash",
+    "gemini-2.0-flash-001",
+    "gemini-2.0-flash-lite-001"
+  ],
+  "folder": "D:\\Работа\\Флай-леди\\family-menu"
+}
